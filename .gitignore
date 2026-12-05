@@ -1,0 +1,6 @@
+out/
+*.obj
+*.o
+*.dll
+*.lib
+*.exe

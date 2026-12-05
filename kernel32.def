@@ -1,0 +1,6 @@
+LIBRARY KERNEL32.dll
+EXPORTS
+  GetModuleHandleW
+  VirtualProtect
+  GetTickCount64
+  OutputDebugStringA
